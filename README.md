@@ -1,1 +1,8 @@
-# visualize_network
+# ネットワークの力指向レイアウト
+
+2015 年の静的 HTML です。D3 v3 の force layout でノードとリンクを描きます。ビルド工程はありません。
+
+- `index.html` 本体
+- `basic.html` 最小例
+
+D3 は `http://d3js.org/d3.v3.min.js` を実行時に読みます。ブラウザが混合コンテンツを止める場合は、スクリプトの URL を https にするか、D3 を同梱してください。データファイルは HTML 内に埋め込まれています。
